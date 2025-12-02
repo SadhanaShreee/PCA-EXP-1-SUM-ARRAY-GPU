@@ -1,7 +1,7 @@
 # PCA: EXP-1  SUM ARRAY GPU
 
-<h3>ENTER YOUR NAME : Sriram Gopalan G</h3>
-<h3>ENTER YOUR REGISTER NO : 212222230149</h3>
+<h3>ENTER YOUR NAME : Sadhana Shree B</h3>
+<h3>ENTER YOUR REGISTER NO : 212223230177</h3>
 <h3>EX. NO : 01</h3>
 <h3>DATE : </h3>
 
@@ -32,8 +32,8 @@ Google Colab with NVCC Compiler
 
 ## PROGRAM:
 ```
-Developed By : Sriram Gopalan G
-Register No. : 212222230149
+Developed By : Sadhana Shree B
+Register No. : 212223230177
 ```
 ```
 %%cuda
